@@ -1,0 +1,6 @@
+# 忽略 Python 编译缓存与系统文件
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1475 @@
+[
+  {
+    "idx": 1,
+    "name": "中国核工业集团有限公司",
+    "site": "https://www.cnnc.com.cn",
+    "relevance": "adj",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "HTTPError: HTTP Error 412: Precondition Failed"
+  },
+  {
+    "idx": 2,
+    "name": "中国航天科技集团有限公司",
+    "site": "https://www.spacechina.com",
+    "relevance": "adj",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「航天科技」，可能是错误域名"
+  },
+  {
+    "idx": 3,
+    "name": "中国航天科工集团有限公司",
+    "site": "https://www.casic.com.cn",
+    "relevance": "adj",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "idx": 4,
+    "name": "中国航空工业集团有限公司",
+    "site": "https://www.avic.com",
+    "relevance": "adj",
+    "title": "中国航空工业集团有限公司",
+    "ok": true,
+    "portal": "https://www.avic.com/sycd/rczp/",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.avic.com/sycd/rczp/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 5,
+    "name": "中国船舶集团有限公司",
+    "site": "https://www.cssc.net.cn",
+    "relevance": "core",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecogn"
+  },
+  {
+    "idx": 6,
+    "name": "中国兵器工业集团有限公司",
+    "site": "https://www.norincogroup.com.cn",
+    "relevance": "adj",
+    "title": "中国兵器工业集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 7,
+    "name": "中国兵器装备集团有限公司",
+    "site": "https://www.csgc.com.cn",
+    "relevance": "adj",
+    "title": "中国兵器装备集团有限公司 &gt; 首页",
+    "ok": true,
+    "portal": "https://www.csgc.com.cn/csgc/rlzy/rczp/A003006005Gone1.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.csgc.com.cn/csgc/rlzy/rczp/A003006005Gone1.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 8,
+    "name": "中国电子科技集团有限公司",
+    "site": "https://www.cetc.com.cn",
+    "relevance": "adj",
+    "title": "中国电子科技集团有限公司-中国电子科技集团有限公司",
+    "ok": true,
+    "portal": "https://wecruit.hotjob.cn/SU6056ebe60dcad424d03e1c5b/mc/position/overseas",
+    "links": [
+      {
+        "text": "中国电科2027届校园招聘正式启动",
+        "url": "https://www.cetc.com.cn/zgdk/1593022/1592495/2127615/index.html"
+      },
+      {
+        "text": "中国电科2026届校园招聘正式启动",
+        "url": "https://www.cetc.com.cn/zgdk/1593022/1592495/2108992/index.html"
+      },
+      {
+        "text": "高端引才",
+        "url": "https://wecruit.hotjob.cn/SU6056ebe60dcad424d03e1c5b/mc/position/overseas"
+      },
+      {
+        "text": "社会招聘",
+        "url": "https://wecruit.hotjob.cn/SU6056ebe60dcad424d03e1c5b/mc/position/society"
+      },
+      {
+        "text": "校园招聘",
+        "url": "https://wecruit.hotjob.cn/SU6056ebe60dcad424d03e1c5b/mc/position/campus"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 9,
+    "name": "中国航空发动机集团有限公司",
+    "site": "https://www.aecc.cn",
+    "relevance": "adj",
+    "title": "中国航空发动机集团 | 中国航发",
+    "ok": true,
+    "portal": "https://aecc.iguopin.com/?aisiteOutPageId=ff0044fba3374837bc388977708fbd3c",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://aecc.iguopin.com/?aisiteOutPageId=ff0044fba3374837bc388977708fbd3c"
+      },
+      {
+        "text": "人才招聘网",
+        "url": "https://aecc.iguopin.com/?aisiteOutPageId=5dd683ff019f48ca9249f6eeaf78e286"
+      },
+      {
+        "text": "中国航空发动机集团有限公司2027届校园招聘重磅开启",
+        "url": "https://www.aecc.cn/aecc/gggs/2026073017062513709/index.html"
+      },
+      {
+        "text": "中国航空发动机集团总部招聘公告",
+        "url": "https://www.aecc.cn/aecc/gggs/2026061315114976587/index.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 10,
+    "name": "中国特种化工集团有限公司",
+    "site": "",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "未配置官网（新设或未公开）"
+  },
+  {
+    "idx": 11,
+    "name": "中国融通资产管理集团有限公司",
+    "site": "https://www.crtamc.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "idx": 12,
+    "name": "中国石油天然气集团有限公司",
+    "site": "https://www.cnpc.com.cn",
+    "relevance": "adj",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "HTTPError: HTTP Error 412: Precondition Failed"
+  },
+  {
+    "idx": 13,
+    "name": "中国石油化工集团有限公司",
+    "site": "https://www.sinopec.com",
+    "relevance": "adj",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "idx": 14,
+    "name": "中国海洋石油集团有限公司",
+    "site": "https://www.cnooc.com.cn",
+    "relevance": "adj",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「海洋石油」，可能是错误域名"
+  },
+  {
+    "idx": 15,
+    "name": "国家石油天然气管网集团有限公司",
+    "site": "https://www.pipechina.com.cn",
+    "relevance": "none",
+    "title": "国家石油天然气管网集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 16,
+    "name": "国家电网有限公司",
+    "site": "https://www.sgcc.com.cn",
+    "relevance": "core",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "idx": 17,
+    "name": "中国南方电网有限责任公司",
+    "site": "https://www.csg.cn",
+    "relevance": "core",
+    "title": "中国南方电网",
+    "ok": true,
+    "portal": "http://zhaopin.csg.cn/",
+    "links": [
+      {
+        "text": "员工招聘",
+        "url": "http://zhaopin.csg.cn/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 18,
+    "name": "中国华能集团有限公司",
+    "site": "https://www.chng.com.cn",
+    "relevance": "core",
+    "title": "首页 - 中国华能集团有限公司",
+    "ok": true,
+    "portal": "https://www.chng.com.cn/list_zpxx/-/article/cQQKaBtwslFy/list/23524/",
+    "links": [
+      {
+        "text": "招聘信息",
+        "url": "https://www.chng.com.cn/list_zpxx/-/article/cQQKaBtwslFy/list/23524/"
+      },
+      {
+        "text": "招聘结果",
+        "url": "https://www.chng.com.cn/list_zpjg/-/article/BfIVelVARKdi/list/23529/"
+      },
+      {
+        "text": "招聘系统",
+        "url": "https://www.chng.com.cn/list_zpxt/-/article/nIRkxmKOSFaS/list/23534/"
+      },
+      {
+        "text": "新闻中心",
+        "url": "https://www.chng.com.cn/list_jtyw/-/article/vUfd4jOBhajJ/list/23204/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 19,
+    "name": "中国大唐集团有限公司",
+    "site": "https://www.china-cdt.com",
+    "relevance": "core",
+    "title": "中国大唐集团有限公司",
+    "ok": true,
+    "portal": "https://zhaopin.china-cdt.com/index.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://zhaopin.china-cdt.com/index.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 20,
+    "name": "中国华电集团有限公司",
+    "site": "https://www.chd.com.cn",
+    "relevance": "core",
+    "title": "中国华电集团有限公司",
+    "ok": true,
+    "portal": "https://www.chd.com.cn/webfront/webpage/web/contentList/channelId/50da77ddba204b85821fecccb3abc804/pageNo/1",
+    "links": [
+      {
+        "text": "员工发展与招聘",
+        "url": "https://www.chd.com.cn/webfront/webpage/web/contentList/channelId/50da77ddba204b85821fecccb3abc804/pageNo/1"
+      },
+      {
+        "text": "招聘信息",
+        "url": "https://www.chd.com.cn/webfront/webpage/web/contentList/channelId/c802da7172754e8f8a3fc3bc02d7bfd7/pageNo/1"
+      },
+      {
+        "text": "招聘平台",
+        "url": "https://rencaishichang.chd.com.cn"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 21,
+    "name": "国家电力投资集团有限公司",
+    "site": "https://www.spic.com.cn",
+    "relevance": "core",
+    "title": "国家电力投资集团有限公司",
+    "ok": true,
+    "portal": "https://spic2027.iguopin.com/",
+    "links": [
+      {
+        "text": "校园招聘",
+        "url": "https://spic2027.iguopin.com/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 22,
+    "name": "中国长江三峡集团有限公司",
+    "site": "https://www.ctg.com.cn",
+    "relevance": "core",
+    "title": "中国长江三峡集团有限公司",
+    "ok": true,
+    "portal": "https://www.zhipin.com/dz/sxjt",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.zhipin.com/dz/sxjt"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 23,
+    "name": "中国雅江集团有限公司",
+    "site": "",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "未配置官网（新设或未公开）"
+  },
+  {
+    "idx": 24,
+    "name": "国家能源投资集团有限责任公司",
+    "site": "https://www.ceic.com",
+    "relevance": "core",
+    "title": "国家能源集团",
+    "ok": true,
+    "portal": "https://zhaopin.chnenergy.com.cn/",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://zhaopin.chnenergy.com.cn/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 25,
+    "name": "中国电信集团有限公司",
+    "site": "https://www.chinatelecom.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "HTTPError: HTTP Error 412: Precondition Failed"
+  },
+  {
+    "idx": 26,
+    "name": "中国联合网络通信集团有限公司",
+    "site": "https://www.chinaunicom.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+  },
+  {
+    "idx": 27,
+    "name": "中国移动通信集团有限公司",
+    "site": "https://www.chinamobile.com",
+    "relevance": "none",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「移动」，可能是错误域名"
+  },
+  {
+    "idx": 28,
+    "name": "中国卫星网络集团有限公司",
+    "site": "",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "未配置官网（新设或未公开）"
+  },
+  {
+    "idx": 29,
+    "name": "国家数据集团有限公司",
+    "site": "",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "未配置官网（新设或未公开）"
+  },
+  {
+    "idx": 30,
+    "name": "中国电子信息产业集团有限公司",
+    "site": "https://www.cec.com.cn",
+    "relevance": "adj",
+    "title": "中国电子信息产业集团有限公司",
+    "ok": true,
+    "portal": "https://career.cec.com.cn/",
+    "links": [
+      {
+        "text": "人才发展",
+        "url": "https://career.cec.com.cn/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 31,
+    "name": "中国第一汽车集团有限公司",
+    "site": "https://www.faw.com.cn",
+    "relevance": "weak",
+    "title": "中国第一汽车集团有限公司",
+    "ok": true,
+    "portal": "https://www.faw.com.cn/fawcn/373692/rlzy17/rczl/index.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.faw.com.cn/fawcn/373692/rlzy17/rczl/index.html"
+      },
+      {
+        "text": "招聘流程",
+        "url": "https://www.faw.com.cn/fawcn/373692/rlzy17/zpzq/index.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 32,
+    "name": "东风汽车集团有限公司",
+    "site": "https://www.dfmc.com.cn",
+    "relevance": "core",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occur"
+  },
+  {
+    "idx": 33,
+    "name": "中国一重集团有限公司",
+    "site": "https://www.cfhi.com",
+    "relevance": "weak",
+    "title": "中国一重集团有限公司",
+    "ok": true,
+    "portal": "https://www.cfhi.com/yizhonggroup/rlzy/rczp/index.shtml",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.cfhi.com/yizhonggroup/rlzy/rczp/index.shtml"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 34,
+    "name": "中国机械工业集团有限公司",
+    "site": "https://www.sinomach.com.cn",
+    "relevance": "adj",
+    "title": "中国机械工业集团有限公司",
+    "ok": true,
+    "portal": "https://zhaopin.sinomach.com.cn/",
+    "links": [
+      {
+        "text": "员工招聘信息",
+        "url": "https://zhaopin.sinomach.com.cn/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 35,
+    "name": "哈尔滨电气集团有限公司",
+    "site": "https://www.hpec.com",
+    "relevance": "weak",
+    "title": "哈尔滨电气股份有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 36,
+    "name": "中国东方电气集团有限公司",
+    "site": "https://www.dongfang.com",
+    "relevance": "weak",
+    "title": "中国东方电气集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 37,
+    "name": "鞍钢集团有限公司",
+    "site": "https://www.ansteel.cn",
+    "relevance": "adj",
+    "title": "鞍钢集团官方网站",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 38,
+    "name": "中国宝武钢铁集团有限公司",
+    "site": "https://www.baowugroup.com",
+    "relevance": "adj",
+    "title": "中国宝武钢铁集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 39,
+    "name": "中国矿产资源集团有限公司",
+    "site": "",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "未配置官网（新设或未公开）"
+  },
+  {
+    "idx": 40,
+    "name": "中国铝业集团有限公司",
+    "site": "https://www.chalco.com.cn",
+    "relevance": "adj",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「铝业」，可能是错误域名"
+  },
+  {
+    "idx": 41,
+    "name": "中国远洋海运集团有限公司",
+    "site": "https://www.coscoshipping.com",
+    "relevance": "none",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「远洋」，可能是错误域名"
+  },
+  {
+    "idx": 42,
+    "name": "中国航空集团有限公司",
+    "site": "https://www.airchina.com.cn",
+    "relevance": "none",
+    "title": "中国国际航空公司-飞机票查询预订_航班查询_最新打折特价机票",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 43,
+    "name": "中国东方航空集团有限公司",
+    "site": "https://www.ceair.com",
+    "relevance": "none",
+    "title": "中国东方航空",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 44,
+    "name": "中国南方航空集团有限公司",
+    "site": "https://www.csair.com",
+    "relevance": "none",
+    "title": "中国南方航空官网-机票查询,机票预定,航班查询",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 45,
+    "name": "中国中化控股有限责任公司",
+    "site": "https://www.sinochem.com",
+    "relevance": "core",
+    "title": "中国中化控股有限责任公司 | 中国中化 | Sinochem Holdings",
+    "ok": true,
+    "portal": "http://job.sinochem.com/",
+    "links": [
+      {
+        "text": "工作机会&nbsp;&nbsp;&gt;",
+        "url": "http://job.sinochem.com/"
+      },
+      {
+        "text": "科技人才专项&mdash;&mdash;欢迎访问我们的战略型",
+        "url": "https://www.sinochem.com/16166.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 46,
+    "name": "中粮集团有限公司",
+    "site": "https://www.cofco.com",
+    "relevance": "weak",
+    "title": "中粮集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 47,
+    "name": "中国五矿集团有限公司",
+    "site": "https://www.minmetals.com.cn",
+    "relevance": "core",
+    "title": "中国五矿",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 48,
+    "name": "中国通用技术（集团）控股有限责任公司",
+    "site": "https://www.genertec.com.cn",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+    "idx": 49,
+    "name": "中国建筑集团有限公司",
+    "site": "https://www.cscec.com",
+    "relevance": "weak",
+    "title": "中国建筑",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 50,
+    "name": "中国储备粮管理集团有限公司",
+    "site": "https://www.sinograin.com.cn",
+    "relevance": "none",
+    "title": "首页-中储粮",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 51,
+    "name": "中国南水北调集团有限公司",
+    "site": "https://www.csnwd.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "idx": 52,
+    "name": "国家开发投资集团有限公司",
+    "site": "https://www.sdic.com.cn",
+    "relevance": "none",
+    "title": "国家开发投资集团有限公司",
+    "ok": true,
+    "portal": "https://www.iguopin.com",
+    "links": [
+      {
+        "text": "人才招聘&nbsp;",
+        "url": "https://www.iguopin.com"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 53,
+    "name": "招商局集团有限公司",
+    "site": "https://www.cmhk.com",
+    "relevance": "weak",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「招商局」，可能是错误域名"
+  },
+  {
+    "idx": 54,
+    "name": "华润（集团）有限公司",
+    "site": "https://www.crc.com.hk",
+    "relevance": "weak",
+    "title": "华润集团欢迎您（中国华润有限公司）",
+    "ok": true,
+    "portal": "https://careers.crc.com.cn/index.html",
+    "links": [
+      {
+        "text": "人才引进",
+        "url": "https://careers.crc.com.cn/index.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 55,
+    "name": "中国旅游集团有限公司",
+    "site": "https://www.ctg.cn",
+    "relevance": "none",
+    "title": "中国旅游集团",
+    "ok": true,
+    "portal": "https://www.ctg.cn/careers-t46",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.ctg.cn/careers-t46"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 56,
+    "name": "中国商用飞机有限责任公司",
+    "site": "https://www.comac.cc",
+    "relevance": "adj",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「商用飞机」，可能是错误域名"
+  },
+  {
+    "idx": 57,
+    "name": "中国节能环保集团有限公司",
+    "site": "https://www.cecep.cn",
+    "relevance": "weak",
+    "title": "中国节能环保集团有限公司 &gt; 首页",
+    "ok": true,
+    "portal": "https://www.cecep.cn/cecep/zyly/rczp/jngs/A008014003001Gone1.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.cecep.cn/cecep/zyly/rczp/jngs/A008014003001Gone1.html"
+      },
+      {
+        "text": "员工招聘和评审",
+        "url": "https://www.cecep.cn/cecep/xxgk/ygps/A008010008Gone1.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 58,
+    "name": "中国国际工程咨询有限公司",
+    "site": "https://www.ciecc.com.cn",
+    "relevance": "none",
+    "title": "中国国际工程咨询有限公司",
+    "ok": true,
+    "portal": "https://www.ciecc.com.cn/art/2026/10/26/art_1598_125491.html",
+    "links": [
+      {
+        "text": "中咨公司2027年校园招聘公告",
+        "url": "https://www.ciecc.com.cn/art/2026/10/26/art_1598_125491.html"
+      },
+      {
+        "text": "中咨数智咨询（北京）有限公司社会招聘公告",
+        "url": "https://www.ciecc.com.cn/art/2026/10/12/art_1598_125170.html"
+      },
+      {
+        "text": "中国国际工程咨询有限公司社会招聘公告",
+        "url": "https://www.ciecc.com.cn/art/2026/9/10/art_1598_124773.html"
+      },
+      {
+        "text": "中咨（南京）工程咨询有限公司2026年社会招聘公告",
+        "url": "https://www.ciecc.com.cn/art/2026/8/12/art_1598_124171.html"
+      },
+      {
+        "text": "中咨高技术咨询中心有限公司2026年招聘公告",
+        "url": "https://www.ciecc.com.cn/art/2026/8/12/art_1598_124170.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 59,
+    "name": "中国诚通控股集团有限公司",
+    "site": "https://www.cctgroup.com.cn",
+    "relevance": "none",
+    "title": "中国诚通控股集团有限公司_中国诚通控股集团有限公司",
+    "ok": true,
+    "portal": "http://www.ccthr.com",
+    "links": [
+      {
+        "text": "中国诚通关于谨防虚假招聘信息的声明",
+        "url": "https://www.cctgroup.com.cn/cctgroup/2026-10/14/article_2026101417131125482.html"
+      },
+      {
+        "text": "诚通人力资源有限公司",
+        "url": "http://www.ccthr.com"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 60,
+    "name": "中国中煤能源集团有限公司",
+    "site": "https://www.chinacoal.com",
+    "relevance": "weak",
+    "title": "中国中煤能源集团有限公司",
+    "ok": true,
+    "portal": "https://zhaopin.chinacoal.com/home?s=IEwNM5lbYASz5EomTawcar2A%2B%2BdGA8hEkVzq9ldbKDdAQRl0dCnSpvPiUSPSkNQcZ5udNww1Qg%2FAa21fbICZNxTX5IbxhKkLeUQEZyZmlw4%3D",
+    "links": [
+      {
+        "text": "中煤内蒙古能源有限公司公开招聘公告",
+        "url": "https://www.chinacoal.com/col/col37/art/2026/art_4ac71931268cc139ad231c8ddefbaa84.html"
+      },
+      {
+        "text": "中煤绿能所属天镇、渭南、东津公司及项目公司公开招聘公告",
+        "url": "https://www.chinacoal.com/col/col37/art/2026/art_9e9ee3ce49a844d2d694e2ad43b7a691.html"
+      },
+      {
+        "text": "平朔集团通防管理部、煤基烯烃项目工程管理部管理技术人员招聘公",
+        "url": "https://www.chinacoal.com/col/col37/art/2026/art_391efcc45b20410395fa07856d1d0934.html"
+      },
+      {
+        "text": "中煤鄂尔多斯能源化工有限公司面向中国中煤系统内及社会公开招聘",
+        "url": "https://www.chinacoal.com/col/col37/art/2026/art_c89ac116dacaef453f90bc1a990ca33e.html"
+      },
+      {
+        "text": "中国中煤能源股份有限公司海南分公司2026年面向社会公开招聘",
+        "url": "https://www.chinacoal.com/col/col37/art/2026/art_87d27a41be1346e9879a815f277ccf49.html"
+      },
+      {
+        "text": "中煤鄂尔多斯能源化工有限公司面向中国中煤系统内及社会公开招聘",
+        "url": "https://www.chinacoal.com/col/col37/art/2026/art_4ecd919dbe9e4a2b50b86c179b7e82c7.html"
+      },
+      {
+        "text": "人才招聘",
+        "url": "https://zhaopin.chinacoal.com/home?s=IEwNM5lbYASz5EomTawcar2A%2B%2BdGA8hEkVzq9ldbKDdAQRl0dCnSpvPiUSPSkNQcZ5udNww1Qg%2FAa21fbICZNxTX5IbxhKkLeUQEZyZmlw4%3D"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 61,
+    "name": "中国煤炭科工集团有限公司",
+    "site": "https://www.ccteg.cn",
+    "relevance": "adj",
+    "title": "中国煤炭科工集团",
+    "ok": true,
+    "portal": "https://cctegjob.iguopin.com/",
+    "links": [
+      {
+        "text": "在线招聘",
+        "url": "https://cctegjob.iguopin.com/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 62,
+    "name": "中国机械科学研究总院集团有限公司",
+    "site": "https://www.cam.com.cn",
+    "relevance": "adj",
+    "title": "首页-中国机械科学研究总院集团有限公司",
+    "ok": true,
+    "portal": "https://camzhaopin.zhiye.com/custom/index",
+    "links": [
+      {
+        "text": "招聘入口",
+        "url": "https://camzhaopin.zhiye.com/custom/index"
+      },
+      {
+        "text": "人才招聘公告",
+        "url": "https://www.cam.com.cn/channels/640.html"
+      },
+      {
+        "text": "员工招聘信息",
+        "url": "https://www.cam.com.cn/channels/647.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 63,
+    "name": "中国钢研科技集团有限公司",
+    "site": "https://www.cisri.com",
+    "relevance": "core",
+    "title": "中国钢研",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 64,
+    "name": "中国化学工程集团有限公司",
+    "site": "https://www.cncec.cn",
+    "relevance": "adj",
+    "title": "中国化学工程集团有限公司官网",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 65,
+    "name": "中国盐业集团有限公司",
+    "site": "https://www.chinasalt.com.cn",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "idx": 66,
+    "name": "中国建材集团有限公司",
+    "site": "https://www.cnbm.com.cn",
+    "relevance": "adj",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「建材」，可能是错误域名"
+  },
+  {
+    "idx": 67,
+    "name": "中国有色矿业集团有限公司",
+    "site": "https://www.cnmc.com.cn",
+    "relevance": "core",
+    "title": "中国有色矿业集团有限公司",
+    "ok": true,
+    "portal": "https://hrcnmc.iguopin.com/",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://hrcnmc.iguopin.com/"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 68,
+    "name": "中国稀土集团有限公司",
+    "site": "https://www.cmoc.com",
+    "relevance": "adj",
+    "title": "洛阳栾川钼业集团股份有限公司",
+    "ok": true,
+    "portal": "https://wecruit.hotjob.cn/SU67e513c01c240e188726a2e9/pb/index.html",
+    "links": [
+      {
+        "text": "加入我们",
+        "url": "https://wecruit.hotjob.cn/SU67e513c01c240e188726a2e9/pb/index.html"
+      }
+    ],
+    "error": "标题未含校验词「稀土」，可能是错误域名"
+  },
+  {
+    "idx": 69,
+    "name": "中国资源循环集团有限公司",
+    "site": "",
+    "relevance": "core",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "未配置官网（新设或未公开）"
+  },
+  {
+    "idx": 70,
+    "name": "中国有研科技集团有限公司",
+    "site": "https://www.grinm.com",
+    "relevance": "core",
+    "title": "中国有研科技集团有限公司 > 首页",
+    "ok": true,
+    "portal": "https://www.grinm.com/yyjt/rlzy/zpgg/A007005003Gone1.html",
+    "links": [
+      {
+        "text": "招聘公告",
+        "url": "https://www.grinm.com/yyjt/rlzy/zpgg/A007005003Gone1.html"
+      },
+      {
+        "text": "中国有研科技集团有限公司2024年应届毕业生招聘公告",
+        "url": "https://www.grinm.com/yyjt/rlzy/zpgg/2026/5/I1507060272710287360.html"
+      },
+      {
+        "text": "有研科技集团有限公司2023年应届毕业生招聘公告",
+        "url": "https://www.grinm.com/yyjt/rlzy/zpgg/2026/5/I1507058738861703168.html"
+      },
+      {
+        "text": "有研科技集团有限公司2022年毕业生招聘公告",
+        "url": "https://www.grinm.com/yyjt/rlzy/zpgg/2026/5/I1507057799018840064.html"
+      },
+      {
+        "text": "有研科技集团有限公司2020-2021年毕业生招聘公告",
+        "url": "https://www.grinm.com/yyjt/rlzy/zpgg/2026/5/I1507056686194491392.html"
+      },
+      {
+        "text": "有研科技集团有限公司2020年应届毕业生春季招聘公告",
+        "url": "https://www.grinm.com/yyjt/rlzy/zpgg/2026/5/I1507053904532078592.html"
+      },
+      {
+        "text": "中国有研科技集团有限公司2027年应届毕业生招聘公告",
+        "url": "https://www.grinm.com/yyjt/xwzx/qygg/2026/9/I1549373618742362112.html"
+      },
+      {
+        "text": "关于公开招聘中国有研所属有研鼎盛投资发展有限公司副总经理的公",
+        "url": "https://www.grinm.com/yyjt/xwzx/qygg/2026/5/I1505950249749839872.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 71,
+    "name": "矿冶科技集团有限公司",
+    "site": "https://www.bgrimm.com",
+    "relevance": "core",
+    "title": "矿冶科技集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 72,
+    "name": "中国国际技术智力合作集团有限公司",
+    "site": "https://www.ciic.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls "
+  },
+  {
+    "idx": 73,
+    "name": "中国建筑科学研究院有限公司",
+    "site": "https://www.cabr.com.cn",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "idx": 74,
+    "name": "中国中车集团有限公司",
+    "site": "https://www.crrcgc.cc",
+    "relevance": "adj",
+    "title": "中国中车股份有限公司-首页",
+    "ok": true,
+    "portal": "https://crrc.hotjob.cn/?aisiteOutPageId=714859",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://crrc.hotjob.cn/?aisiteOutPageId=714859"
+      },
+      {
+        "text": "",
+        "url": "https://crrc.hotjob.cn"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 75,
+    "name": "中国长安汽车集团有限公司",
+    "site": "https://www.changan.com.cn",
+    "relevance": "core",
+    "title": "长安汽车官方网站",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 76,
+    "name": "中国铁路通信信号集团有限公司",
+    "site": "https://www.crsc.cn",
+    "relevance": "none",
+    "title": "中国通号网 > 首页",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 77,
+    "name": "中国铁路工程集团有限公司",
+    "site": "https://www.crec.cn",
+    "relevance": "weak",
+    "title": "中国中铁 | 中国中铁股份有限公司",
+    "ok": true,
+    "portal": "https://www.crec.cn/web/rlzy65/rczp11/index.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.crec.cn/web/rlzy65/rczp11/index.html"
+      }
+    ],
+    "error": "标题未含校验词「铁路工程」，可能是错误域名"
+  },
+  {
+    "idx": 78,
+    "name": "中国铁道建筑集团有限公司",
+    "site": "https://www.crcc.cn",
+    "relevance": "weak",
+    "title": "中国铁建股份有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「铁道建筑」，可能是错误域名"
+  },
+  {
+    "idx": 79,
+    "name": "中国交通建设集团有限公司",
+    "site": "https://www.ccccltd.cn",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "HTTPError: HTTP Error 521: "
+  },
+  {
+    "idx": 80,
+    "name": "中国信息通信科技集团有限公司",
+    "site": "https://www.cict.com",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error timed out>"
+  },
+  {
+    "idx": 81,
+    "name": "中国农业发展集团有限公司",
+    "site": "https://www.cnadc.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "HTTPError: HTTP Error 458: status code 458"
+  },
+  {
+    "idx": 82,
+    "name": "中国林业集团有限公司",
+    "site": "https://www.cfgc.cn",
+    "relevance": "none",
+    "title": "中国林业集团",
+    "ok": true,
+    "portal": "https://www.cfgc.cn/cfgc/rlzy/rlxlcd/2025/12/I1450920686624178176.html",
+    "links": [
+      {
+        "text": "中国林业集团有限公司2026年校园招聘公告",
+        "url": "https://www.cfgc.cn/cfgc/rlzy/rlxlcd/2025/12/I1450920686624178176.html"
+      },
+      {
+        "text": "人才招聘",
+        "url": "https://www.cfgc.cn/cfgc/rlzy/rczp/A149007004Gone1.html"
+      },
+      {
+        "text": "校园招聘",
+        "url": "https://www.cfgc.cn/cfgc/rlzy/rczp/xyzp/A149007004001Gone1.html"
+      },
+      {
+        "text": "社会招聘",
+        "url": "https://www.cfgc.cn/cfgc/rlzy/rczp/shzp/A149007004002Gone1.html"
+      },
+      {
+        "text": "中国林业集团有限公司2025年夏季校园招聘拟录用人员公示",
+        "url": "https://www.cfgc.cn/cfgc/xxgk/xxxlcd/2025/12/I1450920998932054016.html"
+      },
+      {
+        "text": "中国林业集团有限公司2026年度春季校园招聘拟录用人员公示",
+        "url": "https://www.cfgc.cn/cfgc/xxgk/gsgg/2026/7/I1525204058342686720.html"
+      },
+      {
+        "text": "中国林业集团有限公司 2026年度校园招聘拟录用人员公示",
+        "url": "https://www.cfgc.cn/cfgc/xxgk/gsgg/2026/2/I1470842805722021888.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 83,
+    "name": "中国医药集团有限公司",
+    "site": "https://www.sinopharm.com",
+    "relevance": "weak",
+    "title": "国药集团",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 84,
+    "name": "中国保利集团有限公司",
+    "site": "https://www.poly.com.cn",
+    "relevance": "none",
+    "title": "中国保利集团有限公司",
+    "ok": true,
+    "portal": "https://www.poly.com.cn/poly/rlzy/rczp/A044008002Gone1.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.poly.com.cn/poly/rlzy/rczp/A044008002Gone1.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 85,
+    "name": "中国建设科技有限公司",
+    "site": "https://www.cbdca.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "idx": 86,
+    "name": "中国冶金地质总局",
+    "site": "https://www.cgmh.com.cn",
+    "relevance": "weak",
+    "title": "厦门长庚医院",
+    "ok": true,
+    "portal": "http://www1.cgmh.com.cn/resume/recruit.asp?TypeId=10983",
+    "links": [
+      {
+        "text": "简历登录",
+        "url": "http://www1.cgmh.com.cn/resume/recruit.asp?TypeId=10983"
+      },
+      {
+        "text": "特需会员",
+        "url": "https://www.cgmh.com.cn/cloudrecruit.aspx?typeid=11045"
+      }
+    ],
+    "error": "标题未含校验词「冶金地质」，可能是错误域名"
+  },
+  {
+    "idx": 87,
+    "name": "中国煤炭地质总局",
+    "site": "https://www.cgmoe.com.cn",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "idx": 88,
+    "name": "新兴际华集团有限公司",
+    "site": "https://www.xinxing.com.cn",
+    "relevance": "weak",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+  },
+  {
+    "idx": 89,
+    "name": "中国民航信息集团有限公司",
+    "site": "https://www.travelsky.com.cn",
+    "relevance": "none",
+    "title": "信天游 - 电子客票验真官网 航空公司官网机票价格总汇",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「民航信息」，可能是错误域名"
+  },
+  {
+    "idx": 90,
+    "name": "中国航空器材集团有限公司",
+    "site": "https://www.casc.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「航空器材」，可能是错误域名"
+  },
+  {
+    "idx": 91,
+    "name": "中国电力建设集团有限公司",
+    "site": "https://www.powerchina.cn",
+    "relevance": "weak",
+    "title": "中国电力建设集团",
+    "ok": true,
+    "portal": "https://www.powerchina.cn/djwq/rczp/index.html",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.powerchina.cn/djwq/rczp/index.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 92,
+    "name": "中国能源建设集团有限公司",
+    "site": "https://www.ceec.net.cn",
+    "relevance": "weak",
+    "title": "中国能源建设股份有限公司",
+    "ok": true,
+    "portal": "https://www.ceec.net.cn/art/2026/5/11/art_11018_2539409.html",
+    "links": [
+      {
+        "text": "中国能源建设集团（股份）有限公司海外高层次人才招聘公告",
+        "url": "https://www.ceec.net.cn/art/2026/5/11/art_11018_2539409.html"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 93,
+    "name": "中国安能建设集团有限公司",
+    "site": "https://www.caeeg.com.cn",
+    "relevance": "none",
+    "title": "",
+    "ok": false,
+    "portal": "",
+    "links": [],
+    "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+  },
+  {
+    "idx": 94,
+    "name": "中国黄金集团有限公司",
+    "site": "https://www.chinagoldgroup.com",
+    "relevance": "weak",
+    "title": "中国黄金集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 95,
+    "name": "中国广核集团有限公司",
+    "site": "https://www.cgnpc.com.cn",
+    "relevance": "core",
+    "title": "中国广核集团有限公司",
+    "ok": true,
+    "portal": "https://www.cgnpc.com.cn/cgn/c101066/zhaopin.shtml",
+    "links": [
+      {
+        "text": "加入我们",
+        "url": "https://www.cgnpc.com.cn/cgn/c101066/zhaopin.shtml"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 96,
+    "name": "华侨城集团有限公司",
+    "site": "https://www.oct.com.cn",
+    "relevance": "none",
+    "title": "404 Not Found",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": "标题未含校验词「华侨城」，可能是错误域名"
+  },
+  {
+    "idx": 97,
+    "name": "南光（集团）有限公司",
+    "site": "https://www.namkwong.com.mo",
+    "relevance": "none",
+    "title": "南光（集团）有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 98,
+    "name": "中国电气装备集团有限公司",
+    "site": "https://www.cee-group.cn",
+    "relevance": "core",
+    "title": "中国电气装备集团有限公司",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  },
+  {
+    "idx": 99,
+    "name": "中国物流集团有限公司",
+    "site": "https://www.chinalogisticsgroup.com.cn",
+    "relevance": "none",
+    "title": "中国物流集团有限公司",
+    "ok": true,
+    "portal": "https://www.chinalogisticsgroup.com.cn/zh-cn/join/hotjob.shtml",
+    "links": [
+      {
+        "text": "招聘信息",
+        "url": "https://www.chinalogisticsgroup.com.cn/zh-cn/join/hotjob.shtml"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 100,
+    "name": "中国国新控股有限责任公司",
+    "site": "https://www.crhc.cn",
+    "relevance": "none",
+    "title": "中国国新控股有限责任公司",
+    "ok": true,
+    "portal": "https://www.crhc.cn//www.crhc.cn/rcfz/rczp/A005007002index_1.htm",
+    "links": [
+      {
+        "text": "人才招聘",
+        "url": "https://www.crhc.cn//www.crhc.cn/rcfz/rczp/A005007002index_1.htm"
+      }
+    ],
+    "error": ""
+  },
+  {
+    "idx": 101,
+    "name": "中国检验认证（集团）有限公司",
+    "site": "https://www.ccic.com",
+    "relevance": "none",
+    "title": "中国检验认证集团",
+    "ok": true,
+    "portal": "",
+    "links": [],
+    "error": ""
+  }
+]
